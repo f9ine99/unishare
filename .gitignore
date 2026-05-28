@@ -1,0 +1,38 @@
+# Built application files
+*.apk
+*.aab
+*.aar
+*.ap_
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration (SDK path, machine-specific)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystores (never commit signing keys)
+*.jks
+*.keystore
+
+# Native / NDK
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Captures / profiling
+/captures
+*.hprof
+
+# Kotlin
+.kotlin/

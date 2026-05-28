@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="feed_header_status_bar_extra_padding">28dp</dimen>
+    <dimen name="card_radius_large">20dp</dimen>
+    <dimen name="card_radius_medium">16dp</dimen>
+    <dimen name="bottom_nav_radius">28dp</dimen>
+    <dimen name="bottom_nav_margin_h">16dp</dimen>
+    <dimen name="bottom_nav_margin_b">16dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="bottom_nav_icon_size">24dp</dimen>
+    <dimen name="bottom_nav_fab_size">48dp</dimen>
+    <dimen name="bottom_nav_fab_slot">56dp</dimen>
+    <dimen name="bottom_nav_indicator_width">64dp</dimen>
+    <dimen name="bottom_nav_indicator_height">32dp</dimen>
+    <dimen name="main_content_bottom_inset">84dp</dimen>
+    <dimen name="profile_list_bottom_padding">24dp</dimen>
+    <dimen name="post_card_margin_h">20dp</dimen>
+    <dimen name="post_card_margin_v">6dp</dimen>
+</resources>

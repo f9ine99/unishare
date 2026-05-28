@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">UniShare</string>
+    <string name="logo_initial">U</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_in_subtitle">To sign in to an account in the application,\nenter your email and password</string>
+    <string name="email_label">E-mail</string>
+    <string name="password_label">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="continue_btn">Continue</string>
+    <string name="dont_have_account_yet">Don’t have an account yet?</string>
+    <string name="create_account_btn">Create an account</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="auth_footer">By continuing, I have read and agree with the\n<u>Terms of Service</u> and <u>Privacy Policy</u></string>
+
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your academic community</string>
+    <string name="register_subtitle">Sign up to access your academic community and share your experiences.</string>
+    <string name="join_unishare">Join UniShare</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="username">Username</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="university">University</string>
+    <string name="department">Department</string>
+    <string name="log_in">Log In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="new_to_unishare">New to UniShare? </string>
+    <string name="already_have_account">Already have an account? </string>
+
+    <string name="no_account_signup">Don\'t have an account? Create one</string>
+    <string name="has_account_login">Already have an account? Sign In</string>
+    <string name="error_invalid_auth">Invalid email or password</string>
+
+    <!-- Main & Feed -->
+    <string name="new_post">New post</string>
+    <string name="nav_feed">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_post">Post</string>
+    <string name="nav_profile">Profile</string>
+    <string name="search_no_results">No posts match your search</string>
+    <string name="search_empty_hint">No posts yet</string>
+    <string name="search_empty_scope">No posts in this scope</string>
+    <string name="dashboard_feed_title">UniShare</string>
+    <string name="section_academic_title">Academic Guidance</string>
+    <string name="section_academic_subtitle">Courses, study tips, instructors &amp; exam prep</string>
+    <string name="section_campus_title">Campus Life</string>
+    <string name="section_campus_subtitle">Dorms, food, transport &amp; campus survival</string>
+    <string name="category_academic">ACADEMIC</string>
+    <string name="category_campus">CAMPUS</string>
+    <string name="filter_all_categories">All</string>
+    <string name="filter_academic">Academic</string>
+    <string name="filter_campus">Campus</string>
+    <string name="filter_scope_label">Filter by</string>
+    <string name="post_category_label">Knowledge category</string>
+    <string name="post_category_required">Please select Academic or Campus</string>
+    <string name="select_category_hint">Choose where this post belongs</string>
+    <string name="my_experiences">My experiences</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="share_experience">Share Experience</string>
+    <string name="search_posts">Search by title, course, or content…</string>
+    <string name="all_posts">All Feed</string>
+    <string name="my_uni">My Uni</string>
+    <string name="my_dept">My Dept</string>
+    <string name="logout">Sign Out</string>
+    <string name="post_details">Experience Details</string>
+    <string name="greeting_welcome">Welcome,</string>
+    <string name="greeting_user">Hi, %1$s</string>
+
+    <!-- Profile -->
+    <string name="profile_subtitle">Your account and shared posts</string>
+    <string name="profile_stat_posts">Posts</string>
+    <string name="profile_stat_likes">Likes</string>
+    <string name="profile_empty_posts">You haven\'t shared any posts yet</string>
+    <string name="profile_back_feed">Back to feed</string>
+    <string name="profile_empty_posts_hint">Go to Home and tap + to share with your campus</string>
+    <string name="my_shared_experiences">My Shared Experiences</string>
+
+    <!-- Empty States -->
+    <string name="no_posts_title">No experiences found</string>
+    <string name="no_posts_subtitle">Be the first to share an experience with your peers!</string>
+    <string name="empty_academic_title">No academic posts yet</string>
+    <string name="empty_academic_subtitle">Share course advice, study strategies, or instructor feedback.</string>
+    <string name="empty_campus_title">No campus life posts yet</string>
+    <string name="empty_campus_subtitle">Share dorm tips, food spots, transport, or adaptation advice.</string>
+    <string name="tab_academic">Academic</string>
+    <string name="tab_campus">Campus Life</string>
+    <string name="academic_resource_label">Academic resource (optional)</string>
+    <string name="academic_resource_hint">PDF, Word, PowerPoint, Excel, or TXT — max 20 MB</string>
+    <string name="attach_resource">Attach file</string>
+    <string name="share_academic_with_file">Share resource with file</string>
+    <string name="academic_upload_banner_hint">Upload PDFs, slides, or notes when you create a post</string>
+    <string name="remove_attachment">Remove attachment</string>
+    <string name="open_resource">Open attached resource</string>
+    <string name="uploading_resource">Uploading resource…</string>
+    <string name="resource_upload_failed">Could not upload file. Please try again.</string>
+    <string name="opening_resource">Opening resource…</string>
+    <string name="resource_open_failed">Could not open resource</string>
+
+    <!-- Create Post -->
+    <string name="create_post_subtitle">Share with your university community</string>
+    <string name="create_post_section_category">Category</string>
+    <string name="create_post_section_details">Post details</string>
+    <string name="create_post_section_location">University &amp; department</string>
+    <string name="publish_experience">Publish Experience</string>
+    <string name="title_hint">Post Title</string>
+    <string name="course_optional">Course Name (Optional)</string>
+    <string name="course_required">Course Name *</string>
+    <string name="share_content_hint">What did you learn? Any advice for fellow students?</string>
+    <string name="academic_title_hint">Topic / Course title</string>
+    <string name="campus_title_hint">Campus life topic</string>
+    <string name="academic_content_hint">Share your academic advice, study strategy, or exam tips</string>
+    <string name="campus_content_hint">Share your campus life experience, tips, or guidance</string>
+    <string name="required_fields_academic">Required: Title, Course, Advice, University, Department</string>
+    <string name="required_fields_campus">Required: Title, Experience, University, Department</string>
+    <string name="title_required_error">Title is required</string>
+    <string name="course_required_error">Course is required for Academic posts</string>
+    <string name="university_required_error">University is required</string>
+    <string name="department_required_error">Department is required</string>
+    <string name="content_required_error">Please provide more detail (min 10 characters)</string>
+    <string name="title">Title</string>
+    <string name="post_experience">Post Experience</string>
+    <string name="edit_post">Edit post</string>
+    <string name="edit_post_subtitle">Update your shared experience</string>
+    <string name="save_changes">Save changes</string>
+    <string name="post_updated_success">Post updated successfully</string>
+    <string name="post_button_helper">Your post will be visible to students in your selected scope</string>
+
+    <!-- Feedback -->
+    <string name="post_success">Experience published successfully!</string>
+    <string name="post_failed_generic">Failed to publish. Please try again.</string>
+    <string name="profile_sync_failed">Could not sync profile. Please complete onboarding and try again.</string>
+    <string name="error_network">Unable to connect. Please check your internet.</string>
+    <string name="error_like_failed">Failed to update like status</string>
+    <string name="error_save_failed">Could not save post. Please try again.</string>
+    <string name="error_comment_failed">Could not load comments.</string>
+    <string name="comment_send_failed">Could not send comment.</string>
+    <string name="comment_too_short">Comment is too short.</string>
+    <string name="username_required">Username is required</string>
+    <string name="username_invalid">Use 3-20 chars: lowercase letters, numbers, . or _</string>
+    <string name="username_taken">That username is already taken</string>
+    <string name="comments">Comments</string>
+    <string name="no_comments_yet">No comments yet. Be the first to comment.</string>
+    <string name="add_comment_hint">Write a comment…</string>
+    <string name="send">Send</string>
+    <string name="bookmark_post">Save post</string>
+    <string name="unbookmark_post">Remove saved post</string>
+    <string name="saved_posts">Saved posts</string>
+    <string name="saved_posts_empty">You have not saved any posts yet.</string>
+    <string name="share_via">Share via</string>
+</resources>
