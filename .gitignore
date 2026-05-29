@@ -39,3 +39,6 @@ Thumbs.db
 
 # Supabase (run migrations manually in dashboard; keep local only)
 supabase/migrations/
+
+# Local developer notes
+note.txt
