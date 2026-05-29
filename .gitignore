@@ -36,3 +36,6 @@ Thumbs.db
 
 # Kotlin
 .kotlin/
+
+# Supabase (run migrations manually in dashboard; keep local only)
+supabase/migrations/
